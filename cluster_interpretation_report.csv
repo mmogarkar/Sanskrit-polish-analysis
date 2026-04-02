@@ -1,0 +1,5 @@
+cluster,n_verses,high_features,low_features
+0,214,pl_punct_ratio (0.14z); length_ratio_score (0.04z); sk_punct_ratio (-0.20z),sk_avg_token_len (-0.47z); combined_similarity (-0.44z); pl_avg_token_len (-0.42z)
+1,155,combined_similarity (1.03z); pos_js_similarity (0.92z); embedding_cosine (0.79z),sk_avg_token_len (-0.08z); pl_punct_ratio (0.00z); pl_avg_token_len (0.28z)
+2,76,sk_avg_token_len (1.48z); pl_avg_token_len (0.58z); pl_punct_ratio (-0.40z),combined_similarity (-1.10z); pos_js_similarity (-1.05z); length_ratio_score (-0.89z)
+3,17,sk_token_count (4.20z); pl_token_count (4.02z); pos_js_similarity (1.35z),sk_avg_token_len (0.03z); pl_punct_ratio (0.04z); pl_avg_token_len (0.17z)

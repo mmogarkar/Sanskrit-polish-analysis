@@ -1,0 +1,2 @@
+n_markers,mean_sk_complexity_sandhi_light,mean_pl_complexity,mean_complexity_similarity,mean_sandhi_sensitivity,median_combined_morph_score,p10_combined_morph_score,p90_combined_morph_score
+462,0.968413572379285,0.8863338176537503,0.9160375006200011,0.0012010265040645262,0.6565576336694593,0.5977797211945521,0.6973921281021792
