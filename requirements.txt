@@ -1,3 +1,4 @@
+# Core dependencies for notebook execution and analysis
 numpy<2
 pandas
 matplotlib
