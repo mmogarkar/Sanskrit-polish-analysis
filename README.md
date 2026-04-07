@@ -71,6 +71,12 @@ Install dependencies:
 pip install -r requirements.txt
 ```
 
+Quick start:
+
+```bash
+jupyter notebook
+```
+
 Run notebooks in order:
 
 1. `sanskrit_polish_structural_similarity.ipynb`
