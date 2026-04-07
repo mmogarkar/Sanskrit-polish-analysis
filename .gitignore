@@ -9,9 +9,15 @@ venv/
 # Jupyter
 .ipynb_checkpoints/
 
+# Tooling caches
+.pytest_cache/
+.mypy_cache/
+
 # OS / editor
 .DS_Store
 .vscode/
+.idea/
 
 # Optional local caches
 *.log
+*.tmp
